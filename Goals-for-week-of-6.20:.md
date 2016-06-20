@@ -5,6 +5,6 @@
 * Start structuring database
 * Update code to post to database
 
-# TODO Later
+# Later
 * Automatically pause all other videos on video play event
 * User logins
