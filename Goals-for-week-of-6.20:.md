@@ -8,3 +8,5 @@
 # Later
 * Automatically pause all other videos on video play event
 * User logins
+* Make things pretty
+* Add recommended videos
