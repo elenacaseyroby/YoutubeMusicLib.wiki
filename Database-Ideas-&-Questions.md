@@ -19,4 +19,6 @@
 
 * Ratings for albums?
 * Do albums need to have all songs?
+* Using python fuzzywuzzy string matching for artist names / album names?
+* How do deal with genres? (Build a genres table ahead of time?)
 
