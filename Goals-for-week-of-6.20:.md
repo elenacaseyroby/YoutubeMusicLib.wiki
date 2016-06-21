@@ -6,7 +6,7 @@
 # Later
 * Automatically pause all other videos on video play event
 * User logins
-* Make things pretty
+* Make things pretty (for now.. something like bootstrap)
 * Add recommended videos
 
 # Check List
