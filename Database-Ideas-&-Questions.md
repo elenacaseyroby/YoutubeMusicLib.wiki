@@ -23,5 +23,5 @@
 * How do deal with genres? (Build a genres table ahead of time?)
 * How do we deal with same band spelled diff?
 * How do we deal with diff bands with the same name?
-
+* How to deal with bad user generated data?
 
