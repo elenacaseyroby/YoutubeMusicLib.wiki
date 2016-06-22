@@ -1,3 +1,8 @@
+# Wednesday branches
+* logins form
+* set up database
+* reach: set up functional logins
+
 # Achievable Goals
 * Start designing a page for users to modify post data (confirm titles, genres, etc)
 * Start structuring database
