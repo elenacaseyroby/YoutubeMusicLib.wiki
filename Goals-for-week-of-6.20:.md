@@ -17,4 +17,5 @@
 # Check List
 * Eliminate bug at page load
 * Allow for multiple searches on one page load
+* Design database structure
 
