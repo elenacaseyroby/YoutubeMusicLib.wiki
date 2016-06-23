@@ -1,16 +1,16 @@
-# Wednesday branches
-* set up database
-* reach: set up functional logins
-
 # Achievable Goals
-* Start designing a page for users to modify post data (confirm titles, genres, etc)
-* Start structuring database
+* Temp page for users to modify post data (confirm titles, genres, etc)
+* Create local mysql db
 * Update code to post to database
+
+# Next week
+* Functional logins
+* Make things pretty (for now.. something like bootstrap)
+* Page to get list of listens, where users can modify data and save to lib
+* start library page (plays need to somehow connect back to main page? like maybe skip using the youtube data api and just fill the array with whatever user wants to play? should be a way to choose one vid and have it fill the rest of the array for you with related vids from your lib)
 
 # Later
 * Automatically pause all other videos on video play event
-* User logins
-* Make things pretty (for now.. something like bootstrap)
 * Add recommended videos
 
 # Check List
