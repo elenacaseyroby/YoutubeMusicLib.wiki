@@ -1,7 +1,8 @@
 # Achievable Goals
-* Temp page for users to modify post data (confirm titles, genres, etc)
 * Create local mysql db
 * Update code to post to database
+* Functional logins
+* Map out what "listens" page should look like (this will also be the confirmations page)
 
 # Next week
 * Functional logins
