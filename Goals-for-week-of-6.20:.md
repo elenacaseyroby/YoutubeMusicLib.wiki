@@ -1,5 +1,4 @@
 # Achievable Goals
-* Create local mysql db
 * Update code to post to database
 * Map out what "listens" page should look like (this will also be the confirmations page)
 
@@ -20,9 +19,10 @@
 * start time of day analysis
 * way to moderate user generated data
 
-# Check List Week 5
+# Completed Check List: Week 5
 * Eliminate bug at page load
 * Allow for multiple searches on one page load
 * Design database structure
 * Set up logins form
+* Create local mysql db
 
