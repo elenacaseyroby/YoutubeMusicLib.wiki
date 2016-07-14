@@ -34,3 +34,6 @@
 * Videos stream from one to the next on play page even when window is minimized.
 * way to moderate user generated data
 * Play videos with quotes in the titles
+* If textbox is blank, set to undefined
+* Remove spaces from beginning and end of textfield entries before posting to db
+
