@@ -27,9 +27,10 @@
 * Add "related videos" section to play page
 * Auto-play random related videos, when playing searched videos and auto-play next vid in list, when playing user's playlist.
 
-# Dream Features:
+# Dream Features & Bug Fixes:
 * Searchable drop down that populates with db content and lets you enter something new if it doesn't exist yet - use for Artists, Albums etc.
 * Forward and Back buttons on play page.
 * searchable genres dropdown that allows you to choose more than one.  Maybe selected appear at top of list.  Or selecting option on dropdown will add to a nice stylized list that allows you to delete your additions before submitting.
 * Videos stream from one to the next on play page even when window is minimized.
 * way to moderate user generated data
+* Play videos with quotes in the titles
