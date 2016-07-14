@@ -1,8 +1,8 @@
-# TODO Week 8
+## TODO Week 8
 * add play functionality to listens page
 * create functional logins
 
-# DONE Week 8
+## DONE Week 8
 * build Listens page that allows you to play music and/or update db
 
 # Completed 
