@@ -1,4 +1,6 @@
 ## TODO Week 8
+* auto-update fields for same vid on "listens" page
+* create "library" page
 * add play functionality to listens page
 * create functional logins
 
