@@ -36,4 +36,8 @@
 * Play videos with quotes in the titles
 * If textbox is blank, set to undefined
 * Remove spaces from beginning and end of textfield entries before posting to db
+* Fix error on displayupdate_data.html page: UnicodeDecodeError: 'ascii' codec can't decode byte 0xf3 in position 17: ordinal not in range(128)
+     * needs to be able to pull rows with data containing non-unicode characters. or I need to change the way videos are saved so non unicode characters are removed before any post is made.
+
+
 
