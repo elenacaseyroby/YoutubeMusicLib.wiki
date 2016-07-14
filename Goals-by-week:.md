@@ -8,13 +8,14 @@
 * start library page (plays need to somehow connect back to main page? like maybe skip using the youtube data api and just fill the array with whatever user wants to play? should be a way to choose one vid and have it fill the rest of the array for you with related vids from your lib) 
 
 # Week 7
-* Finish library play page
+* Automatically pause all other videos on video play event - there is only one 
+* Finish new play page
 * Add filters to library page
 * Add recommended videos (by youtube)
 * Beautify
 
 # Week 8
-* Automatically pause all other videos on video play event
+
 * launch Beta
 * start time of day analysis
 * way to moderate user generated data
@@ -26,3 +27,8 @@
 * Set up logins form
 * Create local mysql db
 
+Dream Features:
+- Searchable drop down that populates with db content and lets you enter something new if it doesn't exist yet - use for Artists, Albums etc.
+- Forward and Back buttons on play page.
+- searchable genres dropdown that allows you to choose more than one.  Maybe selected appear at top of list.  Or selecting option on dropdown will add to a nice stylized list that allows you to delete your additions before submitting.
+- Videos stream from one to the next on play page even when window is minimized.
