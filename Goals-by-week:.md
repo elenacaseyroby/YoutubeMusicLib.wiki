@@ -1,28 +1,9 @@
-# Achievable Goals
+# TODO Week 8
+* add play functionality to listens page
+* create functional logins
 
-(by 6/29)
-
-
-# Reach -> over weekend?
-* Functional logins 
-* start library page (plays need to somehow connect back to main page? like maybe skip using the youtube data api and just fill the array with whatever user wants to play? should be a way to choose one vid and have it fill the rest of the array for you with related vids from your lib) 
-
-# Week 6
-* Update code to post listens from play page to database 
-* Map out what "listens" page should look like (this will also be the confirmations page) 
-
-# Week 7
-* Automatically pause all other videos on video play event - there is only one 
-* Finish new play page
-* Add filters to library page
-* Add recommended videos (by youtube)
-* Beautify
-
-# Week 8
-* Listens page that allows you to play music and/or update db
-* launch Beta
-* start time of day analysis
-
+# DONE Week 8
+* build Listens page that allows you to play music and/or update db
 
 # Completed 
 ## Week 5
@@ -31,6 +12,18 @@
 * Design database structure
 * Set up logins form
 * Create local mysql db
+
+## Week 6
+* Update code to post listens from play page to database 
+* Update db structure to better fit storage needs
+* Map out what "listens" page should look like (this will also be the confirmations page) 
+* Map out what "library" page should looks like
+
+## Week 7
+* Build new "play" page that renders one iframe at a time and renders other videos as elements of a list, each with their own play button
+* Add "selected videos" section to play page
+* Add "related videos" section to play page
+* Auto-play random related videos, when playing searched videos and auto-play next vid in list, when playing user's playlist.
 
 # Dream Features:
 * Searchable drop down that populates with db content and lets you enter something new if it doesn't exist yet - use for Artists, Albums etc.
