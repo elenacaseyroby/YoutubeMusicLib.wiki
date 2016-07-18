@@ -24,8 +24,8 @@
 * Auto-play random related videos, when playing searched videos and auto-play next vid in list, when playing user's playlist.
 
 ## Week 8
-* build Listens page that allows user to clean data & update db
-* create "library" page for saved vids
+* Build "Listens" page that refelects all recent listens and allows user to clean data/update db and save vids to their library
+* Create "library" page for saved vids
 
 
 # Upcoming Features:
