@@ -1,6 +1,7 @@
 each vid has the following properties 
 * youtube title
 * uploaded by user
+
      *user must input (or we could use apis like wiki or last.fm and have user clean data later):
           * artist
           * album
