@@ -1,0 +1,13 @@
+1. Download repo to local folder
+2. Download mysql to your computer and run sql in youtubelib_db.sql to create & fill database.
+3. Make sure app/models.py has the following line set to include your local mysql username and password (you should have set this up when you downloaded mysql.  If you didn't then it will be the default mysql username and password which I believe is "root" and "root":
+```
+engine = create_engine('mysql+pymysql://[username here]:[password here]@127.0.0.1:3306/youtubelib', convert_unicode=True, echo=False)
+```
+4. In terminal, change directories to  project folder and run to start local server 
+```
+. venv/bin/activate
+```
+5. Go to http://localhost:5000/ to see if everything is working.
+
+Let me know if you have issues setting up your environment, which I'm sure you will ;p
