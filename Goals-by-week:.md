@@ -38,6 +38,7 @@
 * Add some sort of date picker functionality to the date range at the top of the displayupdate_data.html page.
 * Ability to filter library 
 * Ability to delete vids from library
+
 # Upcoming Bug Fixes:
 * auto-update fields for same vid on "listens" page so that user can save updates on listens page without updating video data for every listen containing the same video.
 * Fix error on displayupdate_data.html page: UnicodeDecodeError: 'ascii' codec can't decode byte 0xf3 in position 17: ordinal not in range(128)
