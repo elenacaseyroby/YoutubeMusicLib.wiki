@@ -1,5 +1,5 @@
 ## TODO 
-
+* auto-update fields for same vid on "listens" page so that user can save updates on listens page without updating video data for every listen containing the same video.
 * add play functionality to "listens" page
 * create functional logins
 
