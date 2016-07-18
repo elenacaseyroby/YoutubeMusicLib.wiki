@@ -4,7 +4,7 @@
 ```
 engine = create_engine('mysql+pymysql://[username here]:[password here]@127.0.0.1:3306/youtubelib', convert_unicode=True, echo=False)
 ```
-4. In terminal, change directories to  project folder and run to start local server 
+4. In terminal, change directories to  project folder and run the following to start local server 
 ```
 . venv/bin/activate
 ```
