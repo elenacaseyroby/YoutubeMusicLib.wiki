@@ -8,6 +8,9 @@ engine = create_engine('mysql+pymysql://[username here]:[password here]@127.0.0.
 ```
 . venv/bin/activate
 ```
+```
+python run.py
+```
 5. Go to http://localhost:5000/ to see if everything is working.
 
 Let me know if you have issues setting up your environment, which I'm sure you will ;p
