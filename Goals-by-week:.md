@@ -49,6 +49,9 @@
 * Way to moderate user generated data
 * "Listens" page: If textbox is blank, set to undefined
 * Remove spaces from beginning and end of textfield entries before posting to db
+* Recommender Algorithm
+* Advanced filtering
+* Advanced video information editing so users can add genres, etc.
 
 
 
