@@ -26,7 +26,7 @@
 * "Play" page: Play videos with quotes in the titles
 * "Play" page: Videos stream from one to the next on play page even when window is minimized.
 * Pull rows with data containing non-unicode characters. or I need to change the way videos are saved so non unicode characters are removed before any post is made.
-* auto-update fields for same vid on "listens" page so that user can save updates on listens page without updating video data for every listen containing the same video.
+* Only update rows of data that have changed on "Submit Updates" so that user can save updates on listens page without updating video data for every instance of the video (every listen).
 * Ability to filter the "Library"/"Listens" page by artist.
 * Ability to delete vids from library
 * Add some sort of date picker functionality to the date range at the top of the "Listens" page.
