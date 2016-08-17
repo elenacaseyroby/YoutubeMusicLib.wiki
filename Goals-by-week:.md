@@ -1,8 +1,3 @@
-## TODO 
-* auto-update fields for same vid on "listens" page so that user can save updates on listens page without updating video data for every listen containing the same video.
-* add play functionality to "listens" page
-* create functional logins
-
 # Completed 
 ## Week 5
 * Eliminate bug at page load
@@ -40,12 +35,12 @@
 * Pull and save genres, similar artists, state (ex. NY), and years active from Lastfm and uploader and description from Youtube on play.
 * Implement playlists: users can add, update and delete playlists on the "Library"/"Listens" page. Ability to reorder by dragging and dropping tracks. Play playlist by double clicking a track and hide playlist by clicking tape icon.
 * "Library"/"Listens" page refactored so you can search videos and playlists without refreshing the whole page so that videos can play uninterrupted.
+* Add css and bootstrap
 
 
 # Upcoming Features:
-* "Listens" page: Searchable drop down that populates with db content and lets you enter something new if it doesn't exist yet - use for Artists, Albums etc. ~ easy now that we have bootstrap ;)
 * "Play" page: Forward and Back buttons on play page.
-* "Listens" page: Searchable genres dropdown that allows you to choose more than one.  Maybe selected appear at top of list.  Or selecting option on dropdown will add to a nice stylized list that allows you to delete your additions before submitting.
+* "Listens" page: Searchable genres dropdown that allows you to tag more than one genre per video.  Use bootstrap
 * Way to moderate user generated data
 * "Listens" page: If textbox is blank, set to undefined
 * Remove spaces from beginning and end of textfield entries before posting to db
