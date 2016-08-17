@@ -47,7 +47,7 @@
 * Recommender Algorithm
 * Advanced filtering
 * Advanced video information editing so users can add genres, etc.
-
+* Refactor: clean up redundant play.js and playvideo.js code, implement more classes like "video", "listen", and "playlist" with methods like play, add, update, delete to reduce redundancy in code base and make more legible to outsiders. 
 
 
 
