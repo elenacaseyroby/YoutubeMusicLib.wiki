@@ -38,7 +38,7 @@
 * Add css and bootstrap
 
 
-# Upcoming Features:
+# Upcoming Features & Improvements:
 * "Play" page: Forward and Back buttons on play page.
 * "Listens" page: Searchable genres dropdown that allows you to tag more than one genre per video.  Use bootstrap
 * Way to moderate user generated data
