@@ -14,4 +14,4 @@ python run.py
 ```
 5. Go to http://localhost:5000/ to see if everything is working.
 
-Let me know if you have issues setting up your environment, which I'm sure you will ;p
+Let me know if you have issues setting up your environment and I'm happy to help ya get things working :)
