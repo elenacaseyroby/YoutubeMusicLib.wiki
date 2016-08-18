@@ -39,14 +39,15 @@
 
 
 # Upcoming Features & Improvements:
-* "Play" page: Forward and Back buttons on play page.
+* "Play" page: 
+     * Forward and Back buttons on play page.
 * "Listens" page: Searchable genres dropdown that allows you to tag more than one genre per video.  Use bootstrap
-* Way to moderate user generated data
-* "Listens" page: If textbox is blank, set to undefined
-* "Listens" page: Remove spaces from beginning and end of textfield entries before posting to db
+     * Way to moderate user generated data
+     * If textbox is blank, set to undefined
+     * Remove spaces from beginning and end of textfield entries before posting to db
+     * Advanced filtering
+     * Advanced video information editing so users can add genres, etc.
 * Recommender Algorithm
-* "Listens" page: Advanced filtering
-* "Listens" page: Advanced video information editing so users can add genres, etc.
 * Refactor: clean up redundant play.js and playvideo.js code, implement more classes like "video", "listen", and "playlist" with methods like play, add, update, delete to reduce redundancy in code base and make more legible to outsiders. 
 
 
