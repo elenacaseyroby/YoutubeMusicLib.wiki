@@ -37,6 +37,10 @@
 * "Library"/"Listens" page refactored so you can search videos and playlists without refreshing the whole page so that videos can play uninterrupted.
 * Add css and bootstrap
 
+# November
+* Merge "Listens" and "Library" into one page
+* Add option to view "All Indexed Videos" (up to 1500 videos)
+* Add pagination when number of rows in table exceed 100
 
 # Upcoming Features & Improvements:
 * "Play" page: 
