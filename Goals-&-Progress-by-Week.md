@@ -43,6 +43,7 @@
 * Add pagination when number of rows in table exceed 100
 
 # Upcoming Features & Improvements:
+* User Documentation
 * "Play" page: 
      * Forward and Back buttons on play page.
 * "Listens" page: 
