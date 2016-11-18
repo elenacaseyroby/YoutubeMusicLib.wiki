@@ -1,4 +1,4 @@
-### vid properties 
+### video properties:
 * from youtube:
     * youtube title
     * uploaded by user (I need to update db and play.js to collect this data)
