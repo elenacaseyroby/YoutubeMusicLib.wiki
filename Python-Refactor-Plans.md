@@ -9,6 +9,8 @@
 
 * Follow PEP8 guidelines - use linter.
 
+# Read about how flask routes work and if possible, move routes like /listens to Listens.py, etc.
+
 * Try to make as much of the website load without database connection as possible
 * Clean up run.py, config.py, requirements.txt, etc
 
