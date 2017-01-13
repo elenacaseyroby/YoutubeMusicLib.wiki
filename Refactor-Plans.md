@@ -1,20 +1,21 @@
 # Trends
 
-* Make trends test account w test data
-* Clean up trends.js
-* Secure db calls in Trends.py
+* Secure db vulnerabilities 
+* Clean up trends.js and trends.html
 * Write out math behind least squares regression line algorithm
+* Make trends test account w test data
 
 # General
 
-* Follow PEP8 guidelines - use linter.
+* Finish reviewing code with Flake8
 
-* Read about how flask routes work and if possible, move routes like /listens to Listens.py, etc.
+* move models.py into separate class files and then add functions as methods.
+
+***
 
 * Try to make as much of the website load without database connection as possible
 * Clean up run.py, config.py, requirements.txt, etc
 
-* Secure database vulnerabilities 
 * Add migrations
 
 * Refactor user auth
