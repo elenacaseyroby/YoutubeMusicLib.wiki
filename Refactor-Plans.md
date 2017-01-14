@@ -7,9 +7,9 @@
 
 # General
 
-* Finish reviewing code with Flake8
-
 * move models.py into separate class files and then add functions as methods.
+
+* Finish reviewing code with Flake8
 
 ***
 
