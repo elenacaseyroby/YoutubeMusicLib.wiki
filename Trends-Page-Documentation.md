@@ -58,7 +58,7 @@ def get_genre_listens(user_id, start_date, end_date):
     return genre_listens
 ```
 
-* The get_genre_listens() function returns the number of liked videos that the user has listened to in that genre within the given date range.  For now, a video is "liked" if a user has listened to it 3+ times ever.  In the future I hope to implement a more complex algorithm in which the value of a listen decays over time:
+* The get_genre_listens() function returns each genre name with the number of liked videos that the user has listened to in that genre within the given date range.  For now, a video is "liked" if a user has listened to it 3+ times ever.  In the future I hope to implement a more complex algorithm in which the value of a listen decays over time:
 ```
 def get_genre_likes(user_id, start_date, end_date):
     # Count number of videos that user has liked by genre,
