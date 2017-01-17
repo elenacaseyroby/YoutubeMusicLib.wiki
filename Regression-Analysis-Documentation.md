@@ -5,6 +5,7 @@ I am submitting the code I wrote to calculate the linear regression on the trend
 * get_genre_listens()
 * get_genre_likes()
 * get_regression_line().  
+They are described in detail in the Documentation section below.
 
 You can play with the feature, here:
 * http://youtube-music-library.herokuapp.com/my-trends
