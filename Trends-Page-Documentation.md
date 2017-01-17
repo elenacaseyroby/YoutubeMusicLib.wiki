@@ -96,3 +96,5 @@ def get_genre_likes(user_id, start_date, end_date):
         genre_likes[row[1]] = row[2]
     return genre_likes
 ```
+III To find the strength of the correlation between listens and likes, the correlation coefficient is calculated:
+![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsijwh4c40.png)
