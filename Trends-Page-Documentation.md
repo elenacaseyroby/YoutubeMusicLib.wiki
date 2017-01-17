@@ -7,31 +7,31 @@ The trends page shows a user's most played genres for a given time period, where
 I. Database Table Structure (only relevant columns included):
 ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2011.15.58%20PM_zpsocfc04vr.png)
 
-II. Queries:
-    * This is an example of a query that would pull the number of videos user 50 listened to in each genre between December 1, 2016 and January 1, 2017:
+II. Trends.py prepares all the data for the trends page, so it is where we will find the the queries that pull the data for the linear regression chart. 
+
+* The get_genre_regression_data() function prepares the data for the Plotly scatter plot chart, storing them as a list of x,y values, where the number of listened videos in a genre is x and the number of liked videos in a genre is y:
 ```
-SELECT genres.id,
-        genres.name,
-        (SELECT COUNT(*)
-            FROM videos
-            JOIN vids_genres ON videos.youtube_id = vids_genres.youtube_id
-            WHERE vids_genres.genre_id = genres.id
-            AND genres.name != 'music' AND
-            (SELECT COUNT(*)
-                FROM listens
-                WHERE user_id = 50 
-                AND youtube_id = videos.youtube_id
-                AND listened_to_end = 0
-                AND listens.time_of_listen > '2016-12-01' 
-                AND listens.time_of_listen < '2017-01-01'
-            ) > 0
-        ) AS count_videos_listened
-        FROM genres
-        ORDER BY count_videos_listened DESC, genres.name ASC;
+def get_genre_regression_data(user_id, start_date, end_date):
+    # Pair genre likes and genre listens into x, y values by genre.
+    video_listens_by_genre = get_genre_listens(
+        user_id=user_id, start_date=start_date, end_date=end_date)
+    video_likes_by_genre = get_genre_likes(
+        user_id=user_id, start_date=start_date, end_date=end_date)
+    regression_data = []
+    for genre in video_listens_by_genre:
+        if video_listens_by_genre[genre] > 0:
+            track = (
+                video_listens_by_genre[genre],
+                video_likes_by_genre[genre])
+            regression_data.append(track)
+    return regression_data
 ```
-    * This is an example of a query that would pull the number of videos user 50 liked in each genre that they listened to between December 1, 2016 and January 1, 2017.  For now, "Liked" is defined as a video that is played 3+ times (in future, I will probably implement a more complex algorithm in which the value of a listen decays over time):
+* The get_genre_listens() function returns each genre name with the number of videos that the user has listened to in that genre within the given date range:
 ```
-SELECT genres.id,
+def get_genre_listens(user_id, start_date, end_date):
+    # Count number of videos that user has listened to by genre.
+    sql = text("""
+        SELECT genres.id,
         genres.name,
         (SELECT COUNT(*)
             FROM videos
@@ -48,8 +48,22 @@ SELECT genres.id,
             ) > 0
         ) AS count_videos_listened
         FROM genres
-        ORDER BY count_videos_listened DESC, genres.name ASC;
+        ORDER BY count_videos_listened DESC, genres.name ASC;""")
+    results = models.engine.execute(
+        sql, user_id=str(user_id), start_date=start_date, end_date=end_date)
+    rows = results.fetchall()
+    genre_listens = {}
+    for row in rows:
+        genre_listens[row[1]] = row[2]
+    return genre_listens
+```
 
+* The get_genre_listens() function returns the number of liked videos that the user has listened to in that genre within the given date range.  For now, a video is "liked" if a user has listened to it 3+ times ever.  In the future I hope to implement a more complex algorithm in which the value of a listen decays over time:
+```
+def get_genre_likes(user_id, start_date, end_date):
+    # Count number of videos that user has liked by genre,
+    # For now, a video is "liked" if it has 3+ listens ever.
+    sql = text("""
         SELECT genres.id,
         genres.name,
         (SELECT COUNT(*)
@@ -59,19 +73,26 @@ SELECT genres.id,
             AND genres.name != 'music' AND
             (SELECT COUNT(*)
                 FROM listens
-                WHERE user_id = 50 
+                WHERE user_id = :user_id 
                 AND youtube_id = videos.youtube_id
                 AND listened_to_end = 0
-                AND listens.time_of_listen > '2016-12-01'
-                AND listens.time_of_listen < '2017-01-01'
+                AND listens.time_of_listen > :start_date 
+                AND listens.time_of_listen < :end_date
             ) > 0 AND
             (SELECT COUNT(*)
                 FROM listens
-                WHERE user_id = 50 
+                WHERE user_id = :user_id 
                 AND youtube_id = videos.youtube_id
                 AND listened_to_end = 0
             ) > 2
         ) AS count_videos_relistened
         FROM genres
-        ORDER BY count_videos_relistened DESC, genres.name ASC;
+        ORDER BY count_videos_relistened DESC, genres.name ASC;""")
+    results = models.engine.execute(
+        sql, user_id=str(user_id), start_date=start_date, end_date=end_date)
+    rows = results.fetchall()
+    genre_likes = {}
+    for row in rows:
+        genre_likes[row[1]] = row[2]
+    return genre_likes
 ```
