@@ -1,10 +1,3 @@
-# Trends
-
-* Secure db vulnerabilities 
-* Clean up trends.js and trends.html
-* Write out math behind least squares regression line algorithm
-* Make trends test account w test data
-
 # General
 
 * move models.py into separate class files and then add functions as methods.
@@ -16,6 +9,7 @@
 * Try to make as much of the website load without database connection as possible
 * Clean up run.py, config.py, requirements.txt, etc
 
+* Secure db vulnerabilities
 * Add migrations
 
 * Refactor user auth
