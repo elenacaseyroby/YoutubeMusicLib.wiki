@@ -96,6 +96,47 @@ def get_genre_likes(user_id, start_date, end_date):
         genre_likes[row[1]] = row[2]
     return genre_likes
 ```
-III To find the strength of the correlation between listens and likes, the correlation coefficient is calculated:
-![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.27%20PM_zpsnrka53lt.png)
-![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsijwh4c40.png)
+III Correlation
+
+* To find the correlation between listens and likes, the least squared regression line is calculated using the following equations:
+
+* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsijwh4c40.png)
+* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.27%20PM_zpsnrka53lt.png)
+(equations from http://brownmath.com/stat/leastsq.htm)
+
+* The get_regression_line() function takes the list of points output by the get_genre_regression_data() function and outputs a dictionary with keys 'm' and 'b' of the regression line y = m * x + b:
+```
+def get_regression_line(list_of_points):
+    if not list_of_points:
+        regression_line = {'m': 0, 'b': 0}
+        return regression_line
+    else:
+        m = 0
+        b = 0
+        n = 0
+        sumx = 0
+        sumy = 0
+        sumxsquared = 0
+        sumxy = 0
+        for point in list_of_points:
+            if point[0] > 0:
+                n = n + 1
+                sumx = sumx + point[0]
+                sumy = sumy + point[1]
+                sumxsquared = sumxsquared + point[0] * point[0]
+                sumxy = sumxy + point[0] * point[1]
+        if n > 0:
+            m_top = float(sumxy - (sumy * (sumx / n)))
+            m_bottom = float(sumxsquared - (sumx * (sumx / n)))
+            if m_bottom != 0 and m_top != 0:
+                m = float(m_top / m_bottom)
+            b_top = float(sumy - m * sumx)
+            b_bottom = float(n)
+            if b_bottom != 0 and b_top != 0:
+                b = float(b_top / b_bottom)
+        # Where y = m * x + b
+        regression_line = {'m': m, 'b': b}
+        return regression_line
+```
+
+* To find the strength of the correlation between listens and likes, we look at the correlation coefficient, m. The correlation is strong if m >= .7, it is moderate if .7 > m > .3 and it is weak if m <= .3
