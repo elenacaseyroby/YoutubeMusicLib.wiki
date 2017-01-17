@@ -1,7 +1,7 @@
 # Regression Analysis
 
 ## Overview
-The trends page shows a user's most played genres for a given time period, where a play is any video played more than once.  It also shows the correlation between the number of played videos are to the number of liked videos in a genre for each user.  If the correlation is strong, genre plays might be a good indicator of what videos a user might like.  
+The trends page shows a user's most played genres for a given time period, where a play is any video played more than once.  It also shows the correlation between the number of played videos and the number of liked videos in a genre for each user.  If the correlation is strong, genre plays might be a good indicator of what videos a user might like.  
 
 ## How Data is Pulled
 I. Database Table Structure (only relevant columns included):
