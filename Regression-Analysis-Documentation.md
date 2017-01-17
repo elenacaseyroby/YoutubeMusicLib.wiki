@@ -125,8 +125,8 @@ def get_genre_likes(user_id, start_date, end_date):
 
 * To find the correlation between listens and likes, the least squared regression line is calculated using the following equations:
 
-* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsijwh4c40.png)
-* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.27%20PM_zpsnrka53lt.png)
+* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.27%20PM_zpsqraoj0uz.png)
+* ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsfamw4jc6.png)
 (equations from http://brownmath.com/stat/leastsq.htm)
 
 * The get_regression_line() function takes the list of points output by the get_genre_regression_data() function and outputs a dictionary with keys 'm' and 'b' of the regression line y = m * x + b:
