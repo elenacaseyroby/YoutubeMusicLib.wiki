@@ -7,7 +7,7 @@ You can play with the feature, here:
 * user: test.ytml@gmail.com
 * password: TestTest
 
-For a full picture, all of the relevant functions and files are outlined, here:
+For a full picture all of the relevant functions and files are outlined, here:
 * Model: https://github.com/elenacaseyroby/YoutubeMusicLib/blob/master/app/Trends.py
     * Functions: get_genre_regression_data(), get_genre_listens(), get_genre_likes(), get_regression_line()
 * Controller: https://github.com/elenacaseyroby/YoutubeMusicLib/blob/master/app/views.py
