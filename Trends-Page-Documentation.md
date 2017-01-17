@@ -1,3 +1,3 @@
 # Regression Analysis
 I Database Tables
-![](https://www.dropbox.com/s/ly76v4m0qws5zsn/Screen%20Shot%202017-01-16%20at%2011.15.58%20PM.png?dl=0)
+![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2011.15.58%20PM_zpsocfc04vr.png)
