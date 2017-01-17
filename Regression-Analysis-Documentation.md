@@ -22,7 +22,7 @@ For a full picture all of the relevant functions and files are outlined, here:
 The trends page shows a user's most played genres for a given time period, where a play is any video played more than once.  It also shows the correlation between the number of played videos and the number of liked videos in a genre for each user.  If the correlation is strong, genre plays might be a good indicator of what videos a user might like.  
 
 ## How Data is Pulled
-I. Database Table Structure (only relevant columns included):
+I. Database Table Structure (only relevant columns and tables included):
 ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2011.15.58%20PM_zpsocfc04vr.png)
 
 II. Trends.py prepares all the data for the trends page, so it is where we will find the the queries that pull the data for the linear regression chart. 
