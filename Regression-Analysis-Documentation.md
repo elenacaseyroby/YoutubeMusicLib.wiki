@@ -3,9 +3,9 @@
 I am submitting the code I wrote to calculate the linear regression on the trends page.  Specifically I would like you to look at the following functions in the Trends.py file: get_genre_regression_data(), get_genre_listens(), get_genre_likes(), and get_regression_line().  
 
 You can play with the feature, here:
-http://youtube-music-library.herokuapp.com/my-trends
-user: test.ytml@gmail.com
-password: TestTest
+* http://youtube-music-library.herokuapp.com/my-trends
+* user: test.ytml@gmail.com
+( password: TestTest
 
 For a full picture, all of the relevant functions and files are outlined, here:
 * Model: https://github.com/elenacaseyroby/YoutubeMusicLib/blob/master/app/Trends.py
