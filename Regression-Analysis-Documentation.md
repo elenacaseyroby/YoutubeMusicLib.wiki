@@ -5,7 +5,7 @@ I am submitting the code I wrote to calculate the linear regression on the trend
 You can play with the feature, here:
 * http://youtube-music-library.herokuapp.com/my-trends
 * user: test.ytml@gmail.com
-( password: TestTest
+* password: TestTest
 
 For a full picture, all of the relevant functions and files are outlined, here:
 * Model: https://github.com/elenacaseyroby/YoutubeMusicLib/blob/master/app/Trends.py
