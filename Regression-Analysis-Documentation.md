@@ -125,7 +125,7 @@ def get_genre_likes(user_id, start_date, end_date):
 * The get_regression_line() function takes the list of points output by the get_genre_regression_data() function and outputs a dictionary with keys 'm' and 'b' (of the regression line y = m * x + b) and 'r' (the correlation coefficient):
 ```
 def get_regression_line(list_of_points):
-    if len(list_of_points) == 0:
+    if not list_of_points:
         regression_line = {'m': 0, 'b': 0, 'r': 0}
         return regression_line
     else:
