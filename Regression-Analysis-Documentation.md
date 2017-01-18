@@ -25,7 +25,7 @@ For a full picture, all of the relevant functions and files are outlined, here:
 # Documenation 
 
 ## Overview
-The trends page shows a user's most listened genres for a given time period, where a listen occurs every time a video is played.  It also shows the correlation between the number of listens in a genre and the number of liked videos in that genre for each user.  If the correlation is strong, genre listens might be a good indicator of what videos a user might like.  
+The trends page shows a user's most listened genres for a given time period, where a listen occurs every time a video is played.  It also shows the correlation between the number of listens in a genre and the number of liked videos in that genre.  If the correlation is strong, genre listens might be a good indicator of what videos that user might like.  
 
 ## I. Database Table Structure 
 (only relevant columns and tables included)
