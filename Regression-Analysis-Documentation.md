@@ -126,7 +126,7 @@ def get_genre_likes(user_id, start_date, end_date):
 ```
 def get_regression_line(list_of_points):
     if len(list_of_points) == 0:
-        regression_line = {'m': 0, 'b': 0}
+        regression_line = {'m': 0, 'b': 0, 'r': 0}
         return regression_line
     else:
         n = 0
