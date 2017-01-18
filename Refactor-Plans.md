@@ -4,7 +4,7 @@
 
 * Finish reviewing code with Flake8
 
-***
+* Refactor JS 
 
 * Try to make as much of the website load without database connection as possible
 * Clean up run.py, config.py, requirements.txt, etc
