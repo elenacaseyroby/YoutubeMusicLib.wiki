@@ -115,7 +115,7 @@ def get_genre_likes(user_id, start_date, end_date):
 ```
 ## III Regression Analysis
 
-* To find the correlation between listens and likes, the least squared regression line is calculated using the following equations:
+* To show the correlation between listens and likes, the least squared regression line and the correlation coefficient are calculated using the following equations:
 
 * ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.27%20PM_zpsqraoj0uz.png)
 * ![](http://i1108.photobucket.com/albums/h417/metaphoricalfruit/Screen%20Shot%202017-01-16%20at%2010.48.38%20PM_zpsfamw4jc6.png)
