@@ -34,19 +34,19 @@ The trends page shows a user's most listened genres for a given time period, whe
 ## II. Queries
 Trends.py prepares all the data for the trends page, so it is where we will find the the queries that pull the data for the linear regression chart. 
 
-* The get_genre_regression_data() function prepares the data for the Plotly scatter plot chart, storing them as a list of x,y values, where the number of listened videos in a genre is x and the number of liked videos in a genre is y:
+* The get_genre_regression_data() function prepares the data for the Plotly scatter plot chart, storing them as a list of x,y values, where the number of listens in a genre is x and the number of liked videos in a genre is y:
 ```
 def get_genre_regression_data(user_id, start_date, end_date):
     # Pair genre likes and genre listens into x, y values by genre.
-    video_listens_by_genre = get_genre_listens(
+    listens_by_genre = get_genre_listens(
         user_id=user_id, start_date=start_date, end_date=end_date)
     video_likes_by_genre = get_genre_likes(
         user_id=user_id, start_date=start_date, end_date=end_date)
     regression_data = []
-    for genre in video_listens_by_genre:
-        if video_listens_by_genre[genre] > 0:
+    for genre in listens_by_genre:
+        if listens_by_genre[genre] > 0:
             track = (
-                video_listens_by_genre[genre],
+                listens_by_genre[genre],
                 video_likes_by_genre[genre])
             regression_data.append(track)
     return regression_data
@@ -62,9 +62,9 @@ def get_genre_listens(user_id, start_date, end_date):
             JOIN vids_genres ON listens.youtube_id = vids_genres.youtube_id
             WHERE vids_genres.genre_id = genres.id
             AND genres.name != 'music'
-            AND listens.user_id = :user_id 
+            AND listens.user_id = :user_id
             AND listens.listened_to_end = 0
-            AND listens.time_of_listen >= :start_date 
+            AND listens.time_of_listen >= :start_date
             AND listens.time_of_listen <= :end_date
         ) AS total_listens_count
         FROM genres;""")
@@ -81,7 +81,7 @@ def get_genre_listens(user_id, start_date, end_date):
 ```
 def get_genre_likes(user_id, start_date, end_date):
     # Count number of videos that user has liked by genre,
-    # For now, a video is "liked" if it has 3+ listens ever.
+    # For now, a video is "liked" if it has 5+ listens ever.
     sql = text("""
         SELECT genres.name,
         (SELECT COUNT(*)
@@ -91,15 +91,15 @@ def get_genre_likes(user_id, start_date, end_date):
             AND genres.name != 'music' AND
             (SELECT COUNT(*)
                 FROM listens
-                WHERE user_id = :user_id 
+                WHERE user_id = :user_id
                 AND youtube_id = videos.youtube_id
                 AND listened_to_end = 0
-                AND listens.time_of_listen >= :start_date 
+                AND listens.time_of_listen >= :start_date
                 AND listens.time_of_listen <= :end_date
             ) > 0 AND
             (SELECT COUNT(*)
                 FROM listens
-                WHERE user_id = :user_id 
+                WHERE user_id = :user_id
                 AND youtube_id = videos.youtube_id
                 AND listened_to_end = 0
             ) > 4
