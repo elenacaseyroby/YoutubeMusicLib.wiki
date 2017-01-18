@@ -156,7 +156,7 @@ def get_regression_line(list_of_points):
             ((n * sum_xsquared) - (sum_x * sum_x)) *
             ((n * sum_ysquared) - (sum_y * sum_y))))
         r = 0
-        if r_bottom !=0:
+        if r_bottom != 0:
             r = float(r_top / r_bottom)
         # Where y = m * x + b is the regression line
         # and r is the correlation coefficient.
