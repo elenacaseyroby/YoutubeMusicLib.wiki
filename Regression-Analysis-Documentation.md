@@ -54,7 +54,7 @@ def get_genre_regression_data(user_id, start_date, end_date):
 * The get_genre_listens() function returns each genre name with the number of listens in that genre within the given date range.  A listen is stored every time a video is played:
 ```
 def get_genre_listens(user_id, start_date, end_date):
-    # Count number of videos that user has listened to by genre.
+    # Count user listens by genre.
     sql = text("""
         SELECT genres.name,
         (SELECT COUNT(*)
