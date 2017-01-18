@@ -164,4 +164,4 @@ def get_regression_line(list_of_points):
         return regression_line
 ```
 
-* To find the strength of the correlation between listens and likes, we look at the correlation coefficient, r. The correlation is strong if r >= .7, it is moderate if .7 > r > .3 and it is weak if r <= .3
+* To find the strength of the correlation between listens and likes, we look at the correlation coefficient, r. We consider the correlation to be strong if r >= .7, moderate if .7 > r > .3 and weak if r <= .3
