@@ -1,6 +1,6 @@
 # General
 
-* move models.py into separate class files and then add functions as methods.
+* move models.py into separate class files with their respective functions (soon to be methods)
 
 * Finish reviewing code with Flake8
 
